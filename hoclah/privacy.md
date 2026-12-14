@@ -102,7 +102,7 @@ change means HocLah would start collecting any data, the app will tell you befor
 
 Questions about this policy or about HocLah:
 
-- Email: **hcbone888@gmail.com]**
+- Email: **hcbone888@gmail.com**
 - GitHub: **https://github.com/hcboneapp/hoclah/issues**
 
 CodeCircuit
