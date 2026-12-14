@@ -5,11 +5,11 @@ title: HocLah Privacy Policy
 # HocLah Privacy Policy
 
 **Effective date:** 14 December 2026
-**Developer:** CodeCircuit, *One app at a time*
+**Developer:** HCB One App, *One app at a time*
 
 HocLah helps you learn English and Vietnamese on your iPhone and iPad. It is built to keep your learning private:
 **HocLah does not collect, store or share any of your personal data.** There are no accounts, no ads, no analytics
-and no tracking. CodeCircuit does not run any server for HocLah, so your information never reaches us.
+and no tracking. HCB One App does not run any server for HocLah, so your information never reaches us.
 
 ## The short version
 
@@ -35,7 +35,7 @@ show your progress and pass text you share into the app. This data also stays on
 
 Like other app data, HocLah's data may be included in your device backups (for example iCloud Backup or a computer
 backup) if you have turned those on. Those backups are handled by Apple under your Apple Account and Apple's privacy
-policy; CodeCircuit cannot access them.
+policy; HCB One App cannot access them.
 
 ## Permissions HocLah may ask for
 
@@ -56,7 +56,7 @@ receives only the items you select and processes them on your device.
 ## Apple Intelligence and other system features
 
 - **Lesson generation and AI conversation** use Apple's on-device foundation model where your device supports Apple
-  Intelligence. HocLah does not send your topics, lessons or conversations to CodeCircuit or to any third-party AI
+  Intelligence. HocLah does not send your topics, lessons or conversations to HCB One App or to any third-party AI
   service.
 - **Speech models and voices** that are not already on your device may be downloaded from Apple the first time you use
   them. That download is between your device and Apple.
@@ -69,7 +69,7 @@ receives only the items you select and processes them on your device.
 
 If you choose to make a lesson from a web page, HocLah fetches that page **directly from the website you entered**,
 over a secure (HTTPS) connection. As with any visit to a website, that site can see your device's IP address and that
-the request came from HocLah. HocLah does not send the page, or anything about you, to CodeCircuit or anyone else.
+the request came from HocLah. HocLah does not send the page, or anything about you, to HCB One App or anyone else.
 This is the only time HocLah connects to the internet on its own, and it happens only when you ask it to.
 
 Links in the app, such as the word-list credit in **Settings › Acknowledgements**, open in your browser only when you
@@ -86,7 +86,7 @@ goes (for example Files, AirDrop or another app). Once you share it, it is handl
   conversations, saved phrases, widget data and reminders.
 - Deleting the app from your device also removes all of its data from that device.
 
-Because CodeCircuit holds none of your data, there is nothing for us to delete on our side.
+Because HCB One App holds none of your data, there is nothing for us to delete on our side.
 
 ## Children
 
@@ -105,4 +105,4 @@ Questions about this policy or about HocLah:
 - Email: **hcbone888@gmail.com**
 - GitHub: **https://github.com/hcboneapp/hoclah/issues**
 
-CodeCircuit
+HCB One App
